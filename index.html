@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>By Sokichi</title>
+    <style>
+        /* 画面全体の設定 */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* 背景を真っ黒にします */
+            display: flex;
+            justify-content: center;  /* 中身を左右の真ん中に寄せます */
+            align-items: center;      /* 中身を上下の真ん中に寄せます */
+            height: 100vh;            /* 画面全体の高さに合わせます */
+            overflow: hidden;         /* スクロールバーが出ないようにします */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /* すっきりした標準的なフォントにします */
+        }
+
+        /* 中央のコンテンツをまとめる箱の設定 */
+        .container {
+            text-align: center;       /* 文字や絵文字を中央揃えにします */
+        }
+
+        /* メガネの絵文字（🤓）の設定 */
+        .emoji {
+            font-size: 75px;          /* 絵文字の大きさを調整します */
+            line-height: 1;           /* 上下の余計な隙間をなくします */
+            margin-bottom: 25px;      /* 下の文字との間隔を空けます */
+            display: block;           /* きれいに真ん中に配置するための設定です */
+        }
+
+        /* 「By Sokichi」の文字の設定 */
+        .text {
+            color: #e0e0e0;           /* 元の画像に近い、少しだけグレーがかった白にします */
+            font-size: 42px;          /* 文字の大きさを調整します */
+            font-weight: 400;         /* 文字の太さを標準にします */
+            margin: 0;                /* 余計な隙間をリセットします */
+            letter-spacing: 0.5px;    /* 文字と文字の間隔をほんの少しだけ広げます */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <span class="emoji">🤓</span>
+        
+        <p class="text">By Sokichi</p>
+    </div>
+
+</body>
+</html>
